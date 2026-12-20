@@ -1,0 +1,76 @@
+name: Verify OzgurAraclar
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify runtime assets, static generation, unit tests and audit
+        run: |
+          python scripts/check_vendor.py
+          python scripts/build.py
+          git diff --exit-code -- site
+          python scripts/check_site.py
+          python tests/pages_http.py
+          for f in site/js/*.js site/sw.js; do node --check "$f"; done
+          npm test
+          npm audit --prefix audit --audit-level=high
+  browser:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: |
+          pip install -r tests/requirements.txt
+          python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Run browser and offline tests
+        env:
+          BROWSER_ENGINE: ${{ matrix.engine }}
+        run: |
+          if [ "$BROWSER_ENGINE" = webkit ]; then export BLOCK_SERVER=1; fi
+          qa="$(mktemp -d)"
+          cp -R scripts site "$qa/"
+          BASE_URL=https://example.invalid/ozguraraclar python "$qa/scripts/build.py"
+          mkdir "$qa/www"
+          ln -s "$qa/site" "$qa/www/ozguraraclar"
+          export TEST_SERVER_ROOT="$qa/www" TEST_SERVER_SUBPATH=/ozguraraclar
+          export BASE_URL=http://127.0.0.1:8000/ozguraraclar
+          python -m http.server 8000 --bind 127.0.0.1 --directory "$qa/www" >/tmp/ozgur-server.log 2>&1 &
+          server=$!
+          trap 'kill $server; rm -rf "$qa"' EXIT
+          sleep 1
+          python tests/e2e.py
+          OFFLINE_ALL=1 python tests/e2e.py
+      - name: Cache lifecycle and automated accessibility
+        if: matrix.engine == 'chromium'
+        run: |
+          python tests/pwa.py
+          python tests/accessibility.py
+      - name: Upload test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ozguraraclar-${{ matrix.engine }}
+          path: |
+            tests/last-e2e-${{ matrix.engine }}*.json
+            tests/last-pwa.json
+            tests/last-accessibility.json

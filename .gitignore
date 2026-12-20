@@ -1,0 +1,31 @@
+# Local test evidence, private working notes, logs
+/tests/last-*
+/tests/diagnostic-*
+/tests/release-summary.json
+/audit/npm-audit*.json
+/REVIEW.md
+/FINAL-YAYIN-TESTI.md
+*.log
+/private/
+/internal/
+/qa-*/
+# Local environments, build tools, credentials
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*.sqlite*
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# site/google*.html, robots.txt and sitemap.xml are intentionally tracked.

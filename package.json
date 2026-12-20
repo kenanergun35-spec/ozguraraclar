@@ -1,0 +1,12 @@
+{
+  "name": "ozguraraclar",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "node --test tests/core.test.js",
+    "serve": "python3 -m http.server 8000 --directory site",
+    "test:seo": "python3 scripts/check_site.py"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="UTF-8 kodla veya çöz">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; font-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Base64 dönüştür | ÖzgürAraçlar</title>
+<meta property="og:title" content="Base64 dönüştür | ÖzgürAraçlar">
+<meta property="og:description" content="UTF-8 kodla veya çöz">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ozgur-public-base" content="https://kenanergun35-spec.github.io/ozguraraclar"><link rel="canonical" href="https://kenanergun35-spec.github.io/ozguraraclar/tr/base64/"><meta property="og:url" content="https://kenanergun35-spec.github.io/ozguraraclar/tr/base64/"><meta property="og:image" content="https://kenanergun35-spec.github.io/ozguraraclar/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><link rel="alternate" hreflang="tr" href="https://kenanergun35-spec.github.io/ozguraraclar/tr/base64/">
+<link rel="alternate" hreflang="en" href="https://kenanergun35-spec.github.io/ozguraraclar/en/base64/">
+<link rel="alternate" hreflang="x-default" href="https://kenanergun35-spec.github.io/ozguraraclar/tr/base64/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Base64 dönüştür", "description": "UTF-8 kodla veya çöz", "inLanguage": "tr", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://kenanergun35-spec.github.io/ozguraraclar/tr/base64/"}</script>
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../logo.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../../favicon.ico">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<meta name="theme-color" content="#08766a">
+<script type="module" src="../../js/main.js"></script></head>
+<body data-tool="base64">
+<header><div class="header-inner"><a class="brand" id="brand" href="../../"><img src="../../logo.svg" alt="">ÖzgürAraçlar</a><nav class="top-actions"><button id="language" class="secondary" type="button">English</button><button class="secondary theme" id="theme" type="button" aria-label="Temayı değiştir">◐</button></nav></div></header>
+<main><p class="boot-note">Uygulama başlatılamadıysa ZIP içindeki BASLAT.cmd dosyasıyla yerel sunucuyu aç. Doğrudan file:// açılışı modülleri ve PDF işlemlerini desteklemeyebilir.</p>
+<section id="home" hidden>
+  <div class="hero"><div><h2 data-i18n="title">İhtiyacın olan araçlar, tamamen ücretsiz.</h2><p data-i18n="intro">PDF, görsel, metin ve hesaplama işlemlerini dosyalarını yüklemeden yap.</p><p class="free" data-i18n="free">Ücretsiz · Reklamsız · Üyeliksiz</p></div>
+  <div class="hero-search"><label for="search" data-i18n="search">Araç ara</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="PDF, QR, şifre ara…"></div></div></div>
+  <section class="offline-box" aria-label="Çevrimdışı kullanım"><div><strong data-i18n="offlineTitle">İnternet olmadan kullan</strong><p id="offline-status" role="status" aria-live="polite">Çevrimdışı durum kontrol ediliyor…</p><progress id="offline-progress" hidden aria-label="Çevrimdışı indirme"></progress></div><button id="offline-download" type="button" class="secondary" disabled>Tüm araçları çevrimdışı hazırla</button></section>
+  <div class="catalog-top"><h2 data-i18n="home">Tüm araçlar</h2><small id="tool-count">40 / 40</small></div><nav class="categories" id="categories"></nav><div class="grid" id="tools"></div>
+</section>
+<section id="workspace" >
+  <div class="workspace-top"><a id="back" href="../../" data-i18n="home">Tüm araçlar</a><span aria-hidden="true">/</span><span id="breadcrumb"></span></div>
+  <div class="workspace-heading"><span class="tool-icon" id="tool-icon" aria-hidden="true">▤</span><div><h1 id="tool-title" tabindex="-1">Base64 dönüştür</h1><p id="description">UTF-8 kodla veya çöz</p></div></div>
+  <div class="workspace-body"><section class="panel">
+    <div id="file-area" hidden><input type="file" id="upload" hidden><button id="drop" class="drop" type="button"><span class="upload-icon" aria-hidden="true">⬆</span><span id="drop-label">Dosya seç</span><small data-i18n="limits"></small></button><p class="muted" id="file-summary"></p><div id="file-list" class="file-list"></div></div>
+    <div id="warnings"></div><div id="fields" class="form-grid"></div><div id="crop-preview" class="crop-preview" hidden></div>
+    <div id="page-editor" hidden><div class="page-editor-head"><strong id="page-count"></strong><button id="undo" type="button" class="secondary" data-i18n="undo"></button></div><p class="muted" id="preview-note" aria-live="polite"></p><div class="page-board" id="page-board"></div></div>
+    <div class="row-actions"><button class="primary" id="run" type="button" data-i18n="run">İşlemi başlat</button><button class="secondary" id="cancel" type="button" data-i18n="cancel" hidden></button></div>
+    <div class="progress-row"><progress id="process-progress" aria-label="İşlem ilerlemesi" hidden></progress><small id="progress-count"></small></div><p class="status" id="status" role="status" aria-live="polite"></p><div class="output" id="output"></div>
+  </section><aside class="panel help-panel"><h2 data-i18n="help">Nasıl kullanılır?</h2><p id="usage">Dosyalarını veya metnini gir, seçenekleri ayarla ve işlemi başlat.</p><div class="privacy-point"><span aria-hidden="true">✓</span><span data-i18n="localOnly">Dosyalar bu tarayıcıda işlenir.</span></div></aside></div>
+</section></main><footer>ÖzgürAraçlar · <a id="privacy" data-i18n="privacy" href="../../tr/privacy.html">Gizlilik</a> · <a href="../../LICENSE">MIT</a></footer>
+</body></html>

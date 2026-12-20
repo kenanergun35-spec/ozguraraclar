@@ -1,0 +1,113 @@
+%PDF-1.7
+%µ¶
+
+1 0 obj
+<</Type/Catalog/Pages 2 0 R/AcroForm<</Fields[7 0 R]>>/OpenAction<</S/JavaScript/JS(app.alert\(\("QA only"\)\))>>>>
+endobj
+
+2 0 obj
+<</Type/Pages/Count 1/Kids[4 0 R]>>
+endobj
+
+3 0 obj
+<</Font<</helv 5 0 R>>>>
+endobj
+
+4 0 obj
+<</Type/Page/MediaBox[0 0 595 842]/Rotate 0/Resources 3 0 R/Parent 2 0 R/Contents[6 0 R]/Annots[7 0 R 9 0 R 10 0 R 11 0 R]>>
+endobj
+
+5 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
+endobj
+
+6 0 obj
+<</Length 88>>
+stream
+
+q
+BT
+1 0 0 1 60 762 Tm
+/helv 11 Tf [<464f524d20414e44204c494e4b2053414d504c45>]TJ
+ET
+Q
+
+endstream
+endobj
+
+7 0 obj
+<</Type/Annot/Subtype/Widget/FT/Tx/T(test)/NM(fitz-W0)/Rect[60 717 250 742]/F 4/BS<</S/S/W 0>>/DA(0 0 0 rg /Helv 0 Tf)/Ff 0/V(test value)/AP<</N 8 0 R>>>>
+endobj
+
+8 0 obj
+<</Type/XObject/Subtype/Form/BBox[0 0 190 25]/Matrix[1 0 0 1 0 0]/Resources<</Font<</Helv 5 0 R>>>>/Length 88>>
+stream
+/Tx BMC
+q
+0 w
+0 0 190 25 re
+W
+n
+BT
+0 0 0 rg
+0 5 Td
+/Helv 25 Tf
+(test value) Tj
+ET
+Q
+EMC
+
+endstream
+endobj
+
+9 0 obj
+<</A<</S/URI/URI(https://example.invalid/)>>/Rect[60 687 250 712]/BS<</W 0>>/Subtype/Link/NM(fitz-L0)>>
+endobj
+
+10 0 obj
+<</Type/Annot/Subtype/Text/Rect[101 643 119 661]/C[1 1 0]/Popup 11 0 R/P 4 0 R/F 28/Contents(Test note)/Name/Note/AP<</N 12 0 R>>/NM(fitz-A0)>>
+endobj
+
+11 0 obj
+<</Type/Annot/Subtype/Popup/Parent 10 0 R/Rect[32 730 232 830]>>
+endobj
+
+12 0 obj
+<</Type/XObject/Subtype/Form/BBox[0 0 16 16]/Matrix[1 0 0 1 0 0]/Length 99>>
+stream
+1 1 0 rg
+1 w
+0.5 0.5 15 15 re
+b
+1 0 0 -1 4 12 cm
+0 g
+0 0 8 1 re
+0 2 8 1 re
+0 4 8 1 re
+0 6 8 1 re
+f
+
+endstream
+endobj
+
+xref
+0 13
+0000000000 65535 f 
+0000000016 00000 n 
+0000000148 00000 n 
+0000000200 00000 n 
+0000000241 00000 n 
+0000000382 00000 n 
+0000000471 00000 n 
+0000000608 00000 n 
+0000000779 00000 n 
+0000001013 00000 n 
+0000001133 00000 n 
+0000001294 00000 n 
+0000001376 00000 n 
+
+trailer
+<</Size 13/Root 1 0 R/ID[<20C39E47622EC3BE07026C03C284C39C><B41A3DFCE97F6EF99A555A21E6A56F85>]>>
+startxref
+1587
+%%EOF
